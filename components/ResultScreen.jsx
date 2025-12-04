@@ -36,7 +36,7 @@ const ResultScreen = ({ score, total, restart }) => {
   }
   
   const copyUPI = () => {
-    navigator.clipboard.writeText("ambatijayacharan18@ybl");
+    navigator.clipboard.writeText("roopchand@ybl");
     alert("UPI ID copied to clipboard! ✅");
   };
   
@@ -93,7 +93,7 @@ const ResultScreen = ({ score, total, restart }) => {
               <div className="upi-icon">💳</div>
               <div className="upi-details">
                 <span className="upi-label">UPI ID</span>
-                <span className="upi-id">ambatijayacharan18@ybl</span>
+                <span className="upi-id">roopchand@ybl</span>
               </div>
               <div className="copy-icon">📋</div>
             </div>
